@@ -20,7 +20,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&family=Italiana&display=swap" rel="stylesheet">
 
 <style>
   :root{
@@ -103,8 +103,11 @@
     backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid rgba(245,239,226,.12)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
   .brand{display:flex;align-items:center;gap:12px}
-  .logo-ico{width:34px;height:34px;flex:none;object-fit:contain}
-  .wordmark{font-family:var(--serif);font-size:23px;font-weight:600;color:var(--cream);
+  .logo-ico{width:46px;height:46px;flex:none;object-fit:contain}
+  .lockup{display:flex;flex-direction:column;gap:6px}
+  .wordmark-sub{font-family:var(--sans);font-size:9px;font-weight:500;letter-spacing:.32em;
+    color:rgba(245,239,226,.78);line-height:1;white-space:nowrap}
+  .wordmark{font-family:'Italiana',var(--serif);font-size:26px;font-weight:400;color:var(--cream);white-space:nowrap;
     letter-spacing:.02em;line-height:1}
   .navlinks{display:flex;gap:30px;align-items:center}
   .navlinks a{font-size:14px;font-weight:500;color:rgba(245,239,226,.85);transition:color .2s}
@@ -220,7 +223,8 @@
   /* ---------- footer ---------- */
   footer{background:var(--charcoal);color:rgba(245,239,226,.72);padding:64px 0 30px;font-size:14px}
   .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:44px}
-  footer .wordmark{color:var(--cream);margin-bottom:12px}
+  footer .wordmark{color:var(--cream)}
+  footer .brand{margin-bottom:14px!important}
   footer .tag{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--amber)}
   footer h4{font-family:var(--sans);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
     color:var(--cream);margin-bottom:16px;font-weight:600}
@@ -233,6 +237,9 @@
 
   /* ---------- responsive ---------- */
   @media(max-width:900px){
+    .logo-ico{width:40px;height:40px}
+    .wordmark{font-size:21px}
+    .wordmark-sub{font-size:8px;letter-spacing:.26em}
     section{padding:70px 0}
     .menubtn{display:block}
     .navlinks{position:fixed;inset:70px 0 auto 0;flex-direction:column;background:var(--navy);
@@ -260,7 +267,7 @@
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="Akard & Co. home">
       <img class="logo-ico" src="Images/logo-mark.png" alt="Akard & Co. logo">
-      <span class="wordmark">Akard &amp; Co.</span>
+      <span class="lockup"><span class="wordmark">AKARD &amp; CO.</span><span class="wordmark-sub">REAL ESTATE BROKERAGE</span></span>
     </a>
     <nav class="navlinks" id="nav">
       <a href="#about">About</a>
@@ -532,7 +539,7 @@
       <div>
         <div class="brand" style="margin-bottom:6px">
           <img class="logo-ico" src="Images/logo-mark.png" alt="Akard & Co. logo">
-          <span class="wordmark" style="color:var(--cream)">Akard &amp; Co.</span>
+          <span class="lockup"><span class="wordmark" style="color:var(--cream)">AKARD &amp; CO.</span><span class="wordmark-sub">REAL ESTATE BROKERAGE</span></span>
         </div>
         <p class="tag">National experience. Dallas instincts.</p>
       </div>
